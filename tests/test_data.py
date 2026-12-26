@@ -74,7 +74,7 @@ def write_bundle(directory: Path, products: list[dict[str, object]]) -> None:
         rejection_counts={},
         queries=[{"name": "unit-test"}],
         command="python tests/test_data.py",
-        user_agent="FoodGraphKGAssistant/0.1 (https://github.com/teopaleface/foodgraph-kg-assistant)",
+        user_agent="MealMapper/1.0 (https://github.com/teopaleface/Meal-Mapper)",
     )
     (directory / "products.json").write_bytes(products_bytes)
     (directory / "manifest.json").write_bytes(canonical_json_bytes(manifest))

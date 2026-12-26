@@ -26,9 +26,9 @@ SOURCE_URL = "https://en.wikibooks.org/wiki/Cookbook"
 LICENSE_URL = "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
 EXTRACTOR_VERSION = 4
 DEFAULT_USER_AGENT = (
-    "FoodGraphCourseDemo/0.1 "
+    "MealMapper/1.0 "
     "(educational local snapshot; "
-    "https://github.com/teopaleface/foodgraph-kg-assistant)"
+    "https://github.com/teopaleface/Meal-Mapper)"
 )
 INGREDIENT_HEADING = re.compile(
     r"(?ims)^==+\s*(?:ingredients?|ingredient list)\s*==+\s*(.*?)(?=^==+[^=]|\Z)"

@@ -26,7 +26,7 @@ from foodgraph.data import (
 
 
 USER_AGENT = (
-    "FoodGraphKGAssistant/0.1 (https://github.com/teopaleface/foodgraph-kg-assistant)"
+    "MealMapper/1.0 (https://github.com/teopaleface/Meal-Mapper)"
 )
 SEARCH_URL = "https://world.openfoodfacts.org/api/v2/search"
 PRODUCT_URL = "https://world.openfoodfacts.org/api/v3/product/{code}"
